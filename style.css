@@ -104,3 +104,6 @@ body{
     display: grid;
     gap: 40px;
 }
+#circle, #circle2, #circle3{
+    touch-action: none;
+}

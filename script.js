@@ -30,6 +30,7 @@ btn.addEventListener("click", function(){
 let activecircle = null;
 let isDragging = false;
 body.addEventListener("pointerdown", function(evt){
+    evt.preventDefault();
     // assures the event only gets triggered when circle/knob is clicked not otherwise
     if(evt.target===circle || evt.target===circle2 || evt.target===circle3){ 
         isDragging = true;
@@ -42,6 +43,7 @@ body.addEventListener("pointerdown", function(evt){
 
 // moves the knob in the direction of mouse
 body.addEventListener("pointermove", function(evt){
+    evt.preventDefault();
     let position = scrollbar.getBoundingClientRect();
     let x = evt.clientX - position.left;
     x = Math.max(0, Math.min(x, position.width)); // ensures that knob never leaves scrollbar while moving 
