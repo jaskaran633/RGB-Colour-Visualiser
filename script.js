@@ -30,9 +30,9 @@ btn.addEventListener("click", function(){
 let activecircle = null;
 let isDragging = false;
 body.addEventListener("pointerdown", function(evt){
-    evt.preventDefault();
     // assures the event only gets triggered when circle/knob is clicked not otherwise
     if(evt.target===circle || evt.target===circle2 || evt.target===circle3){ 
+        evt.preventDefault();
         isDragging = true;
         activecircle = evt.target; 
     }else{
