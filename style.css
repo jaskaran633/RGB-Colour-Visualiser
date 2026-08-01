@@ -1,0 +1,106 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+html, body{
+    height: 100%;
+    width: 100%;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    padding-top: 40px;
+}
+#rectangle{
+    height: 200px;
+    width: 300px;
+    background-color: rgb(255, 0, 0);
+}
+#container{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+
+}
+#scrollbar{
+    position: relative;
+    display: flex;
+    align-items: center;
+    background-color: red;
+    height: 10px;
+    width: 270px;
+}
+
+#circle{
+
+    position: absolute;
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+    background-color: #333;
+}
+#scrollbar2{
+    position: relative;
+    display: flex;
+    align-items: center;
+    background-color: green;
+    height: 10px;
+    width: 270px;
+}
+
+#circle2{
+
+    position: absolute;
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+    background-color: #333;
+}
+
+#scrollbar3{
+   position: relative;
+    display: flex;
+    align-items: center;
+    background-color: blue;
+    height: 10px;
+    width: 270px;
+}
+
+#circle3{
+    position: absolute;
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+    background-color: #333;
+}
+
+
+#container input{
+    width: 100%;
+    border-radius: 10px;
+    color: white;
+    outline: none;
+    border:none;
+    padding: 8px;
+    background-color: #444;
+
+}
+#selector{
+    display: flex;
+    gap: 10px;
+}
+#selector button{
+    color: black;
+    border:none;
+    padding: 5px;
+    border-radius: 8px;
+    
+
+}
+
+#mover{
+    display: grid;
+    gap: 40px;
+}
